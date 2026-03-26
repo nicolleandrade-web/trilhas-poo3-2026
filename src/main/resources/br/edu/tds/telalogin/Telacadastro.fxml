@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import org.kordamp.ikonli.javafx.FontIcon?>
+
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="br.edu.tds.telalogin.TelacadastroController">
+   <children>
+      <BorderPane prefHeight="500.0" prefWidth="700.0">
+         <left>
+            <AnchorPane prefHeight="415.0" prefWidth="256.0" style="-fx-background-color: #51063e;" BorderPane.alignment="CENTER">
+               <children>
+                  <ImageView fitHeight="245.0" fitWidth="260.0" layoutY="128.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../../../../../../../../Downloads/Seja%20Bem-Vindo%20com%20elegância%20(2).png" />
+                     </image>
+                  </ImageView>
+               </children></AnchorPane>
+         </left>
+         <center>
+            <AnchorPane prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: #eecbe5;" BorderPane.alignment="CENTER">
+               <children>
+                  <TextField layoutX="61.0" layoutY="175.0" prefHeight="28.0" prefWidth="291.0" promptText="Nome Completo" style="-fx-border-color: #51063e; -fx-border-width: 0px 0px 2px 0px; -fx-background-color: transparent;" />
+                  <PasswordField layoutX="222.0" layoutY="208.0" prefHeight="28.0" prefWidth="134.0" promptText="Senha" style="-fx-border-color: #51063e; -fx-border-width: 0px 0px 2px 0px; -fx-background-color: transparent;" />
+                  <TextField layoutX="64.0" layoutY="245.0" prefHeight="28.0" prefWidth="294.0" promptText="e-mail" style="-fx-border-color: #51063e; -fx-border-width: 0px 0px 2px 0px; -fx-background-color: transparent;" />
+                  <ImageView fitHeight="225.0" fitWidth="248.0" layoutX="94.0" layoutY="-22.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../../../../../../../../Downloads/ChatGPT%20Image%205%20de%20mar.%20de%202026,%2013_58_51.png" />
+                     </image>
+                  </ImageView>
+                  <TextField layoutX="61.0" layoutY="208.0" prefHeight="28.0" prefWidth="123.0" promptText="nome do usuario" style="-fx-border-color: #51063e; -fx-border-width: 0px 0px 2px 0px; -fx-background-color: transparent;" />
+                  <TextField layoutX="64.0" layoutY="281.0" prefHeight="28.0" prefWidth="293.0" promptText="CPF" style="-fx-border-color: #51063e; -fx-border-width: 0px 0px 2px 0px; -fx-background-color: transparent;" />
+                  <FontIcon iconColor="#51063e" iconLiteral="fas-key" iconSize="20" layoutX="195.0" layoutY="229.0" />
+                  <FontIcon iconColor="#51063e" iconLiteral="fas-user" iconSize="20" layoutX="35.0" layoutY="229.0" wrappingWidth="19.375" />
+                  <FontIcon iconColor="#51063e" iconLiteral="fas-envelope" iconSize="20" layoutX="35.0" layoutY="266.0" />
+                  <FontIcon iconColor="#51063e" iconLiteral="fas-user-circle" iconSize="20" layoutX="35.0" layoutY="196.0" />
+                  <FontIcon iconColor="#51063e" iconLiteral="fas-id-card" iconSize="20" layoutX="34.0" layoutY="302.0" text="" />
+                  <Button layoutX="100.0" layoutY="340.0" mnemonicParsing="false" onAction="#abrirTelaLogin" style="-fx-background-color: #51063e;" text="Cadastrar" textFill="WHITE" />
+                  <Button layoutX="259.0" layoutY="340.0" mnemonicParsing="false" onAction="#abrirTelaLogin" style="-fx-background-color: #51063e;" text="Cancelar" textFill="WHITE" />
+               </children>
+            </AnchorPane>
+         </center>
+      </BorderPane>
+   </children>
+</AnchorPane>
